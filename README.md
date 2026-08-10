@@ -2,7 +2,7 @@
 
 A static website for [Jutti Tales](https://www.instagram.com/jutti_tales/) — handcrafted Punjabi juttis with cash on delivery across Nepal.
 
-**Live site:** https://wanderer056.github.io/jutti-tales-website/
+**Live site:** https://juttitales.com/
 
 ## Features
 
@@ -34,10 +34,10 @@ Customers browse the site, then DM [@jutti_tales](https://www.instagram.com/jutt
 
 ## SEO notes
 
-After publishing, submit the sitemap to [Google Search Console](https://search.google.com/search-console):
+After publishing, submit the sitemap to [Google Search Console](https://search.google.com/search-console) using a **juttitales.com** property (not the github.io URL):
 
 ```
-https://wanderer056.github.io/jutti-tales-website/sitemap.xml
+https://juttitales.com/sitemap.xml
 ```
 
-Consider adding a custom domain later and updating canonical URLs in `index.html` and `sitemap.xml`.
+Use `https://juttitales.com` everywhere you share the site (Instagram bio, messages, ads). The old `wanderer056.github.io/jutti-tales-website/` link redirects to juttitales.com but should not be used for SEO or sharing.
