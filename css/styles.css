@@ -806,14 +806,15 @@ a {
 
 .reviews-grid {
   display: grid;
-  gap: 2rem;
+  gap: 2.5rem;
   margin-top: 2.5rem;
-  justify-items: center;
+  justify-content: center;
 }
 
 .review-card {
   width: 100%;
-  max-width: 325px;
+  max-width: 605px;
+  justify-self: center;
 }
 
 .review-embed {
@@ -821,30 +822,8 @@ a {
   justify-content: center;
 }
 
-.tiktok-player {
-  width: 100%;
-  max-width: 325px;
-  height: 725px;
-  border: 0;
-  border-radius: 1rem;
-  background: var(--color-line);
-}
-
-.review-creator {
-  margin: 0.75rem 0 0;
-  text-align: center;
-  font-size: 0.875rem;
-  font-weight: 600;
-  color: var(--color-muted);
-}
-
-.review-creator a {
-  color: var(--color-rose-deep);
-}
-
-.review-creator a:hover,
-.review-creator a:focus-visible {
-  color: var(--color-maroon);
+.review-embed .tiktok-embed {
+  margin: 0;
 }
 
 .reviews-disclaimer {
@@ -862,9 +841,14 @@ a {
   margin-top: 1.5rem;
 }
 
-@media (min-width: 1024px) {
+@media (min-width: 768px) {
   .reviews-grid {
-    grid-template-columns: repeat(3, 1fr);
-    align-items: start;
+    grid-template-columns: repeat(2, minmax(325px, 1fr));
+  }
+}
+
+@media (min-width: 1200px) {
+  .reviews-grid {
+    grid-template-columns: repeat(3, minmax(325px, 1fr));
   }
 }
