@@ -801,12 +801,12 @@ a {
 /* Creator reviews / TikTok embeds */
 .section-reviews {
   border-top: 1px solid var(--color-line);
-  background: #fff;
+  background: var(--color-cream);
 }
 
 .reviews-grid {
   display: grid;
-  gap: 2.5rem;
+  gap: 2rem;
   margin-top: 2.5rem;
   justify-content: center;
 }
@@ -815,15 +815,27 @@ a {
   width: 100%;
   max-width: 605px;
   justify-self: center;
+  background: transparent;
 }
 
 .review-embed {
   display: flex;
   justify-content: center;
+  overflow: hidden;
+  line-height: 0;
 }
 
 .review-embed .tiktok-embed {
   margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+
+.review-embed iframe {
+  display: block;
+  border: 0;
+  max-width: 100%;
 }
 
 .reviews-disclaimer {
