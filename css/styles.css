@@ -127,6 +127,55 @@ a {
   background: var(--color-maroon);
 }
 
+.btn-tiktok {
+  background: var(--color-ink);
+  color: #fff;
+}
+
+.btn-tiktok:hover,
+.btn-tiktok:focus-visible {
+  background: var(--color-maroon-deep);
+}
+
+.social-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  justify-content: center;
+  margin-top: 2rem;
+}
+
+.header-social {
+  display: none;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.social-icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+  border: 1px solid var(--color-line);
+  background: #fff;
+  color: var(--color-ink);
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.social-icon-btn:hover,
+.social-icon-btn:focus-visible {
+  background: var(--color-rose-soft);
+  color: var(--color-rose-deep);
+}
+
+@media (min-width: 768px) {
+  .header-social {
+    display: flex;
+  }
+}
+
 .icon {
   width: 1rem;
   height: 1rem;
