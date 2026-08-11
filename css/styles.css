@@ -801,21 +801,37 @@ a {
 /* Creator reviews / TikTok embeds */
 .section-reviews {
   border-top: 1px solid var(--color-line);
-  background: var(--color-cream);
+  background: var(--color-rose-soft);
+  overflow: hidden;
+}
+
+.reviews-scroll-hint {
+  display: none;
+  margin-top: 2rem;
+  text-align: center;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--color-muted);
+}
+
+.reviews-carousel {
+  margin-top: 2rem;
 }
 
 .reviews-grid {
   display: grid;
-  gap: 2rem;
-  margin-top: 2.5rem;
+  gap: 1.5rem;
   justify-content: center;
+  grid-template-columns: repeat(3, 325px);
 }
 
 .review-card {
-  width: 100%;
-  max-width: 605px;
-  justify-self: center;
-  background: transparent;
+  width: 325px;
+  background: #fff;
+  border-radius: 1rem;
+  border: 1px solid var(--color-line);
+  box-shadow: 0 4px 20px rgba(58, 21, 32, 0.06);
+  overflow: hidden;
 }
 
 .review-embed {
@@ -834,8 +850,9 @@ a {
 
 .review-embed iframe {
   display: block;
+  width: 325px !important;
+  max-width: 325px !important;
   border: 0;
-  max-width: 100%;
 }
 
 .reviews-disclaimer {
@@ -853,14 +870,43 @@ a {
   margin-top: 1.5rem;
 }
 
-@media (min-width: 768px) {
+@media (max-width: 1099px) {
+  .reviews-scroll-hint {
+    display: block;
+  }
+
+  .reviews-carousel {
+    margin-left: -1.5rem;
+    margin-right: -1.5rem;
+  }
+
   .reviews-grid {
-    grid-template-columns: repeat(2, minmax(325px, 1fr));
+    display: flex;
+    gap: 1rem;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    padding: 0.25rem 1.5rem 1.25rem;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    grid-template-columns: unset;
+  }
+
+  .reviews-grid::-webkit-scrollbar {
+    display: none;
+  }
+
+  .review-card {
+    flex: 0 0 325px;
+    scroll-snap-align: center;
   }
 }
 
-@media (min-width: 1200px) {
-  .reviews-grid {
-    grid-template-columns: repeat(3, minmax(325px, 1fr));
+@media (max-width: 374px) {
+  .review-card,
+  .review-embed iframe,
+  .review-embed .tiktok-embed {
+    width: min(325px, calc(100vw - 3rem)) !important;
+    max-width: min(325px, calc(100vw - 3rem)) !important;
+    min-width: 0 !important;
   }
 }
