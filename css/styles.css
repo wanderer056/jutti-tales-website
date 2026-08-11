@@ -819,11 +819,15 @@ a {
 .review-embed {
   display: flex;
   justify-content: center;
-  min-height: 725px;
 }
 
-.review-embed .tiktok-embed {
-  margin: 0 auto;
+.tiktok-player {
+  width: 100%;
+  max-width: 325px;
+  height: 725px;
+  border: 0;
+  border-radius: 1rem;
+  background: var(--color-line);
 }
 
 .review-creator {
